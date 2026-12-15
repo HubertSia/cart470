@@ -8,7 +8,4 @@ As for me, here is a repo of the controller that I've done so far: https://githu
 
 Visuial ref:  https://www.figma.com/design/pv2OrKGXdlFEZEOUXlOwH4/Untitled?node-id=0-1&t=193IUh9R1YnIfFUb-1
  
-<<<<<<< HEAD
- 
-=======
->>>>>>> d260c3faa5540bec28bb7a386b4adc220c2cdd66
+
